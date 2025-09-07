@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyE Importaciones</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header-fixed">
+        <div class="header-content">
+            <img src="./images/logo importaciones.png" alt="Logo SyE" class="logo-img">
+            <h1>SyE Importaciones</h1>
+            <p>Estilo Pinterest para tu hogar ✨</p>
+        </div>
+        <nav class="nav-bar">
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <div class="nav-dropdown">
+                    <a href="#productos" class="nav-dropbtn">Productos ▼</a>
+                    <div class="nav-dropdown-content">
+                        <a href="#categoria-dormitorio">Dormitorio</a>
+                        <a href="#categoria-oficina">Oficina</a>
+                        <a href="#categoria-accesorios">Accesorios</a>
+                        <a href="#categoria-mujerropa">Mujer/Ropa</a>
+                    </div>
+                </div>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <form id="search-form" class="nav-search">
+                <input type="text" id="search-input" placeholder="Buscar producto..." autocomplete="off">
+                <button type="submit" id="search-btn">🔍</button>
+            </form>
+        </nav>
+    </header>
+    <main>
+        <!-- Sección de Ofertas/Promociones -->
+        <section id="ofertas" style="background:#f7f1e7;border-top:8px solid #a67c52;border-bottom:8px solid #a67c52;padding:28px 0 24px 0;margin-bottom:24px;">
+            <div class="container" style="max-width:1000px;margin:0 auto;text-align:center;">
+                <h2 style="color:#6d4c2f;font-size:2rem;margin-bottom:10px;margin-top:0;">Ofertas y Promociones</h2>
+                <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:32px;">
+                    <div style="background:#fff;border-radius:18px;box-shadow:0 2px 12px #e7cfa7a0;padding:18px 24px;max-width:260px;">
+                        <img src="./images/promocion cintas.png" alt="Promoción cintas" style="width:100%;border-radius:12px;margin-bottom:12px;">
+                        <h3 style="color:#a67c52;font-size:1.15rem;margin-bottom:6px;margin-top:0;">Cintas navideñas LED</h3>
+                        <p style="margin-bottom:6px;margin-top:0;">¡Lleva 2 y obtén 10% de descuento!</p>
+                        <span style="display:inline-block;background:#e7cfa7;color:#6d4c2f;padding:6px 18px;border-radius:12px;font-weight:bold;cursor:pointer;" onclick="window.open('https://wa.me/59177793215?text=Hola!%20Quiero%20adquirir%20la%20promocion%20de%20cintas%20navideñas,%20quiero%20la%20de%205m%20y%2010m')">Oferta limitada</span>
+                        <div style='margin-top:8px;font-size:0.98em;color:#a67c52;'>5m: Bs 35 &nbsp;|&nbsp; 10m: Bs 60</div>
+                    </div>
+                    <div style="background:#fff;border-radius:18px;box-shadow:0 2px 12px #e7cfa7a0;padding:18px 24px;max-width:260px;">
+                        <img src="./images/reloj negro.jpg" alt="Set de relojes" style="width:100%;border-radius:12px;margin-bottom:12px;">
+                        <h3 style="color:#a67c52;font-size:1.15rem;margin-bottom:6px;margin-top:0;">Set de reloj y pulseras</h3>
+                        <p style="margin-bottom:6px;margin-top:0;">¡Combo especial por Bs 50!</p>
+                        <span style="display:inline-block;background:#e7cfa7;color:#6d4c2f;padding:6px 18px;border-radius:12px;font-weight:bold;cursor:pointer;" onclick="window.open('https://wa.me/59177793215?text=Hola!%20Quiero%20adquirir%20la%20oferta%20del%20set%20de%20reloj')">Solo esta semana</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="inicio" class="section section-inicio" style="padding:32px 0 18px 0;">
+            <div class="container" style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;align-items:center;">
+                <h2 class="section-title" style="color:#6d4c2f;font-size:2rem;margin-bottom:10px;margin-top:0;text-align:center;">Bienvenido a SyE Importaciones</h2>
+                <p class="section-desc" style="max-width:600px;text-align:center;margin:0 auto;">Importamos productos estéticos y modernos para tu hogar, inspirados en el estilo Pinterest. Calidad, elegancia y tendencia en cada artículo.</p>
+            </div>
+        </section>
+        <section id="productos" class="section section-productos" style="padding:32px 0 18px 0;">
+            <div class="container" style="max-width:1000px;margin:0 auto;">
+                <h2 class="section-title" style="color:#6d4c2f;font-size:2rem;margin-bottom:10px;margin-top:0;text-align:center;">Productos Destacados</h2>
+                <div class="products-grid" id="products-grid">
+                    <!-- Cards generadas por JS -->
+                </div>
+            </div>
+        </section>
+        <section id="nosotros" class="section section-nosotros" style="padding:32px 0 18px 0;">
+            <div class="container" style="max-width:1000px;margin:0 auto;">
+                <h2 class="section-title" style="color:#6d4c2f;font-size:2rem;margin-bottom:10px;margin-top:0;text-align:center;">Nosotros</h2>
+                <div class="nosotros-columns">
+                    <div class="nosotros-box">
+                        <h3 style="margin-top:0;">Misión</h3>
+                        <p>Brindar a nuestros clientes productos para el hogar con un estilo estético, moderno y funcional,que transformen cada espacio en un lugar único y acogedor.</p>
+                    </div>
+                    <div class="nosotros-box">
+                        <h3 style="margin-top:0;">Visión</h3>
+                        <p>Ser reconocidos como una marca de confianza y estilo en el sector de importaciones de artículos para el hogar, destacando por ofrecer tendencias innovadoras para el hogar.</p>
+                    </div>
+                    <div class="nosotros-box">
+                        <h3 style="margin-top:0;">Sobre la empresa</h3>
+                        <p>SyE Importaciones nace de la pasión por el diseño y la decoración. Importamos productos cuidadosamente seleccionados, ideales para quienes buscan transformar su hogar con estilo y calidad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contacto" class="section section-contacto" style="padding:32px 0 18px 0;">
+            <div class="container" style="max-width:1000px;margin:0 auto;">
+                <h2 class="section-title" style="color:#6d4c2f;font-size:2rem;margin-bottom:10px;margin-top:0;text-align:center;">Contacto y Entregas</h2>
+                <div class="contacto-box">
+                    <p><strong>Horarios de entrega:</strong> Lunes a Viernes</p>
+                    <p><strong>Lugar:</strong> Correos, monoblock, teleférico del faro de La Paz - Bolivia</p>
+                    <p><strong>Hora:</strong> Medio día</p>
+                    <button class="btn-whatsapp-contact" onclick="window.open('https://wa.me/59177793215?text=Hola!%20Quiero%20consultar%20sobre%20entregas%20SyE%20Importaciones')">
+                    <img src="https://img.icons8.com/color/32/25d366/whatsapp--v1.png" alt="WhatsApp" style="vertical-align:middle;margin-right:8px;">Contactar por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <button id="cart-btn" class="cart-btn" title="Ver carrito">
+        <img src="https://img.icons8.com/ios-filled/28/ffffff/shopping-cart.png" alt="Carrito" style="vertical-align:middle;">
+    </button>
+    <div id="cart-modal" class="cart-modal">
+        <h2>Carrito de compras</h2>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total" id="cart-total"></div>
+        <div class="cart-actions">
+            <button id="cart-checkout" class="btn-main">Comprar</button>
+            <button id="cart-close" class="btn-main">Cerrar</button>
+        </div>
+    </div>
+    <button id="whatsapp-btn" class="whatsapp-btn" title="WhatsApp">
+        <img src="https://img.icons8.com/color/48/25d366/whatsapp--v1.png" alt="WhatsApp" style="width:36px;height:36px;">
+    </button>
+    <!-- Modal de detalles de producto -->
+    <div id="product-modal" class="product-modal" style="display:none;"></div>
+    <footer class="footer-fixed">
+        <span>© 2025 SyE Importaciones</span>
+        <span class="footer-social">
+            <a href="https://www.instagram.com/importacionessye?igsh=MXNqeTN5YnBqZ2VnMwtarget="_blank" title="Instagram"><img src="https://img.icons8.com/color/24/000000/instagram-new.png" alt="Instagram"></a>
+            <a href="https://www.facebook.com/share/19cTPQo3KD/" target="_blank" title="Facebook"><img src="https://img.icons8.com/color/24/000000/facebook-new.png" alt="Facebook"></a>
+            <a href="https://wa.me/59177793215" target="_blank" title="WhatsApp"><img src="https://img.icons8.com/color/24/25d366/whatsapp--v1.png" alt="WhatsApp"></a>
+            <a href="https://www.tiktok.com/@importaciones_sye?_t=ZS-8yzlqxg68I6&_r=1" target="_blank" title="TikTok"><img src="https://img.icons8.com/color/24/000000/tiktok--v1.png" alt="TikTok"></a>
+        </span>
+        <span>Contacto: +591 77793215</span>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>
